@@ -40,7 +40,7 @@ Successfully launched a Windows Server EC2 instance using Amazon Web Services (A
 8. Verified successful access to the Windows desktop.
 
 ### 1. EC2 launching an Instance
-![Windows EC2 Running](https://github.com/JEEVIKAV07/AWS-Solution-Architect-Associate/blob/main/Screenshot%202026-12-06%20095648.png)
+[Windows EC2 Running](https://github.com/JEEVIKAV07/AWS-Solution-Architect-Associate/blob/main/Screenshot%202026-12-06%20095648.png)
 
 ### 2. Windows Desktop
-![Windows Desktop](https://github.com/JEEVIKAV07/AWS-Solution-Architect-Associate/blob/main/EC2%20instance%20creation.jpeg)
+[Windows Desktop](https://github.com/JEEVIKAV07/AWS-Solution-Architect-Associate/blob/main/EC2%20instance%20creation.jpeg)
